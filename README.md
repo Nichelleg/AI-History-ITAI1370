@@ -162,8 +162,6 @@ These activities supported my ability to:
 - Present technical concepts in written discussions
   and research assignments.
 
-*Selected assignments will be added to this repository.*
-
 ---
 
 ## Learning Outcomes
@@ -235,7 +233,7 @@ communication, and effective collaboration.
 
 ## Repository Organization
 
-As coursework is added, this repository will be organized
+This repository will be organized
 using the following structure:
 
 ```text
