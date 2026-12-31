@@ -1,11 +1,9 @@
 # History of Artificial Intelligence | Fall 2025
 
-**Nichelle Graf**  
-Bachelor of Applied Technology — Applied AI & Robotics  
-Houston City College | Fall 2025  
-**Instructor:** Professor Narges De Bary  
-**Course Status:** Completed
-
+#### **Nichelle Graf**  
+#### Bachelor of Applied Technology — AI & Robotics  
+#### Houston City College | Fall 2025  
+#### **Instructor:** Professor Narges De Bary  
 ---
 
 ## About This Repository
@@ -73,7 +71,6 @@ of my professional AI & Robotics portfolio.
 
 ## Collaborative Midterm Research Project
 
-**Status:** Completed  
 **Role:** Team Leader
 
 ### Project Overview
@@ -121,8 +118,6 @@ individual contributions into a coherent final product.
 
 ## AI Terminology & Historical Concepts Glossary
 
-**Status:** Completed
-
 ### Project Overview
 
 Developed coursework documenting terminology and concepts
@@ -154,8 +149,6 @@ as coursework is organized.*
 ---
 
 ## Research & Discussion Assignments
-
-**Status:** Completed coursework
 
 Additional coursework examined the development,
 applications, and implications of artificial intelligence.
@@ -261,11 +254,6 @@ AI-History-Fall2025/
 └── Reflections/
 ```
 
-*Folders will be created as relevant project
-materials are added.*
-
----
-
 ## Portfolio Navigation
 
 **Main AI & Robotics Portfolio:**  
@@ -297,4 +285,4 @@ the corresponding project documentation.
 ---
 
 *Completed Fall 2025 | Houston City College*  
-*Bachelor of Applied Technology — Applied AI & Robotics*
+*Bachelor of Applied Technology — AI & Robotics*
